@@ -1,6 +1,6 @@
 {
-    "name": "賞金媒合（原型）",
-    "short_name": "賞金媒合",
+    "name": "委託媒合（原型）",
+    "short_name": "委託媒合",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#FFFFFF",
